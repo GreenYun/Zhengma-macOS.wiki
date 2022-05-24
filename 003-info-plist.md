@@ -375,8 +375,8 @@ Examples
         <true />
         <key>tsInputMethodCharacterRepertoireKey</key>
         <array>
-            <string>zh-Hans</string>
-            <string>zh-Hant</string>
+            <string>Hans</string>
+            <string>Hant</string>
         </array>
         <key>tsInputMethodIconFileKey</key>
         <string>my_icon.tiff</string>
@@ -454,8 +454,8 @@ Examples
         <true />
         <key>tsInputMethodCharacterRepertoireKey</key>
         <array>
-            <string>zh-Hans</string>
-            <string>zh-Hant</string>
+            <string>Hans</string>
+            <string>Hant</string>
         </array>
         <key>tsInputMethodIconFileKey</key>
         <string>my_icon.tiff</string>
