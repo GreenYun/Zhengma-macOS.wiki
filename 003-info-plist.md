@@ -209,13 +209,12 @@ The `ComponentInputModeDict`
 In modern times, Apple introduced some extra keys for this dictionary.
 
 ### `tsInputModeListKey`
-> Type: `Array` of `Dictionary`
+> Type: `Dictionary`
 
 This is the mandatory key for describing a list of the input modes.
 
-Every item in this array is a key-value pair whose key is the identifier of the
-input mode (`InputModeID`) and whose value is a dictionary of its [input mode
-properties](#input-mode-properties).
+Every entry has its key the identifier of the input mode (`InputModeID`) and
+its value a dictionary of its [input mode properties](#input-mode-properties).
 
 ### `tsVisibleInputModeOrderedArrayKey`
 > Type: `Array` of `String`  
