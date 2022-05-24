@@ -45,15 +45,15 @@ Input Sources".
 > Type: `Boolean`  
 > Optional
 
-No explanation.
-Seems replaced by `TICapsLockLanguageSwitchCapable`.
+Set to `1` if the input source will accept the Caps Lock key for switching to
+other input sources.
 
 ### `TISCapsLockResetOnModeSwitch`
 > Type: `Boolean`  
 > Optional
 
-Metioned in a webpage without any explanation.
-Maybe also replaced by `TICapsLockLanguageSwitchCapable`.
+Set to `1` if the the Cpas Lock status will be reset when the input source is
+switched.
 
 ### `TISDoubleSpaceSubstitution`
 > Type: `String`  
