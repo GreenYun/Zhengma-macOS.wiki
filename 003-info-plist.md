@@ -197,6 +197,12 @@ The icon is used when the user clicks the icon in the menu bar.
 
 Can be the same value as `tsInputMethodIconFileKey`.
 
+### `tsInputMethodPaletteIconFileKey`
+> Type: `String`  
+> Optional
+
+Usage not known yet.
+
 The `ComponentInputModeDict`
 ----------------------------
 
@@ -251,6 +257,12 @@ icon image.
 I have tried to use VoiceOver to read the icon, but VoiceOver read nothing.
 
 *I do not know if this field can be a universal TextInputSource property.*
+
+### `tsInputModeCharacterRepertoireKey`
+> Type: `Array` of `String`  
+> Optional
+
+Same as `tsInputMethodCharacterRepertoireKey` for input modes.
 
 ### `tsInputModeDefaultStateKey`
 > Type: `Boolean`  
@@ -332,6 +344,12 @@ Same as `tsInputMethodAlternateIconFileKey` for input modes.
 
 Although some tech notes say that this key is required, system input methods
 do not use this key.
+
+### `tsInputModePaletteIconFileKey`
+> Type: `String`  
+> Optional
+
+Same as `tsInputMethodPaletteIconFileKey` for input modes.
 
 Examples
 --------
