@@ -111,7 +111,7 @@ func enableInputSource() {
 }
 ```
 
-Again, no neccessary to perform these codes unless you are making some
+Again, no necessary to perform these codes unless you are making some
 user-friendly (as you think) installers.
 
 `IMKServer`
